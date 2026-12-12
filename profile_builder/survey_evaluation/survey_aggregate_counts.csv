@@ -1,0 +1,49 @@
+﻿question_group,response_option,respondents_selecting,survey_respondents,percent_respondents
+professional_offered_services,Others,39,84,46.4
+professional_offered_services,Tailoring/Fashion design,15,84,17.9
+professional_offered_services,Electrical services,9,84,10.7
+professional_offered_services,Hairdressing/Barbing,9,84,10.7
+professional_offered_services,Plumbing,7,84,8.3
+professional_offered_services,Makeup artistry,6,84,7.1
+professional_offered_services,Cleaning services,4,84,4.8
+professional_offered_services,Home tutoring,4,84,4.8
+professional_offered_services,Painting,3,84,3.6
+professional_offered_services,Mechanics,2,84,2.4
+client_services_needed,Tailoring/Fashion design,39,70,55.7
+client_services_needed,Hairdressing/Barbing,33,70,47.1
+client_services_needed,Electrical services,31,70,44.3
+client_services_needed,Plumbing,24,70,34.3
+client_services_needed,Painting,23,70,32.9
+client_services_needed,Carpentry,21,70,30.0
+client_services_needed,Makeup artistry,15,70,21.4
+client_services_needed,Mechanics,14,70,20.0
+client_services_needed,Cleaning services,14,70,20.0
+client_services_needed,Other,5,70,7.1
+client_profile_information,Previous work samples,55,70,78.6
+client_profile_information,Customer reviews,46,70,65.7
+client_profile_information,Services offered,43,70,61.4
+client_profile_information,Location,42,70,60.0
+client_profile_information,Price range,39,70,55.7
+client_profile_information,Availability,32,70,45.7
+client_profile_information,Contact details,24,70,34.3
+client_profile_information,Verification status,23,70,32.9
+client_profile_information,Other,1,70,1.4
+client_search_challenges,Unclear or inconsistent pricing,29,70,41.4
+client_search_challenges,Difficulty finding professionals within my location,27,70,38.6
+client_search_challenges,Difficulty finding qualified professionals,26,70,37.1
+client_search_challenges,Difficulty confirming availability,24,70,34.3
+client_search_challenges,Lack of reliable recommendations,23,70,32.9
+client_search_challenges,Limited access to previous work samples,20,70,28.6
+client_search_challenges,Other,3,70,4.3
+professional_trust_indicators,Reviews from previous customers,58,84,69.0
+professional_trust_indicators,Recommendations from other customers,55,84,65.5
+professional_trust_indicators,Pictures/videos of previous work,47,84,56.0
+professional_trust_indicators,Verified skills or professional qualifications,29,84,34.5
+professional_trust_indicators,Verified identity,26,84,31.0
+professional_trust_indicators,Others,2,84,2.4
+client_trust_indicators,Reviews from previous customers,54,70,77.1
+client_trust_indicators,Verified skills or qualifications,44,70,62.9
+client_trust_indicators,Pictures/videos of previous jobs,32,70,45.7
+client_trust_indicators,Verified identity,30,70,42.9
+client_trust_indicators,Clear pricing,22,70,31.4
+client_trust_indicators,Other,1,70,1.4

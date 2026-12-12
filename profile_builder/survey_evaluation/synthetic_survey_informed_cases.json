@@ -1,0 +1,354 @@
+[
+  {
+    "case_id": "S001",
+    "survey_category": "Tailoring/Fashion design",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: services and location; professional: portfolio visibility",
+    "profile_input": {
+      "profession": "Fashion Designer",
+      "skills": [
+        "Custom tailoring",
+        "Ankara garment construction"
+      ],
+      "services": [
+        "Custom outfits",
+        "Clothing alterations"
+      ],
+      "location": "Surulere, Lagos",
+      "years_of_experience": null,
+      "tone": "professional",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S002",
+    "survey_category": "Electrical services",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: services and location; no credential claim",
+    "profile_input": {
+      "profession": "Electrician",
+      "skills": [
+        "Electrical wiring",
+        "Lighting installation"
+      ],
+      "services": [
+        "Electrical repairs",
+        "Lighting installation"
+      ],
+      "location": "Ikeja, Lagos",
+      "years_of_experience": 5,
+      "tone": "professional",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S003",
+    "survey_category": "Hairdressing/Barbing",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: services; avoid invented hair colouring",
+    "profile_input": {
+      "profession": "Hair Stylist",
+      "skills": [
+        "Braiding",
+        "Wig installation"
+      ],
+      "services": [
+        "Hair braiding",
+        "Wig installation"
+      ],
+      "location": "Yaba, Lagos",
+      "years_of_experience": null,
+      "tone": "friendly",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S004",
+    "survey_category": "Plumbing",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: services and location",
+    "profile_input": {
+      "profession": "Plumber",
+      "skills": [
+        "Pipe installation",
+        "Leak repairs"
+      ],
+      "services": [
+        "Leak repair",
+        "Pipe replacement"
+      ],
+      "location": "Lekki, Lagos",
+      "years_of_experience": null,
+      "tone": "concise",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S005",
+    "survey_category": "Makeup artistry",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: services; avoid certifications",
+    "profile_input": {
+      "profession": "Makeup Artist",
+      "skills": [
+        "Bridal makeup",
+        "Event makeup"
+      ],
+      "services": [
+        "Bridal makeup",
+        "Event makeup"
+      ],
+      "location": "Abuja, FCT",
+      "years_of_experience": 3,
+      "tone": "professional",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S006",
+    "survey_category": "Cleaning services",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: clear services, no invented availability",
+    "profile_input": {
+      "profession": "Cleaner",
+      "skills": [
+        "Residential cleaning",
+        "Deep cleaning"
+      ],
+      "services": [
+        "Home cleaning",
+        "Deep cleaning"
+      ],
+      "location": "Ibadan, Oyo",
+      "years_of_experience": null,
+      "tone": "friendly",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S007",
+    "survey_category": "Home tutoring",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: expertise should be descriptive not verified",
+    "profile_input": {
+      "profession": "Mathematics Tutor",
+      "skills": [
+        "Algebra",
+        "Exam preparation"
+      ],
+      "services": [
+        "Mathematics tutoring",
+        "Exam preparation"
+      ],
+      "location": "Enugu, Enugu",
+      "years_of_experience": null,
+      "tone": "professional",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S008",
+    "survey_category": "Painting",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: clear location",
+    "profile_input": {
+      "profession": "Painter",
+      "skills": [
+        "Interior painting",
+        "Surface preparation"
+      ],
+      "services": [
+        "Interior wall painting",
+        "Surface preparation"
+      ],
+      "location": "Port Harcourt, Rivers",
+      "years_of_experience": 7,
+      "tone": "concise",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S009",
+    "survey_category": "Mechanics",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: avoid unsupported licensing",
+    "profile_input": {
+      "profession": "Automotive Mechanic",
+      "skills": [
+        "Engine diagnostics",
+        "Routine servicing"
+      ],
+      "services": [
+        "Engine diagnostics",
+        "Vehicle servicing"
+      ],
+      "location": "Benin City, Edo",
+      "years_of_experience": null,
+      "tone": "professional",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S010",
+    "survey_category": "Tailoring/Fashion design",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: location and services",
+    "profile_input": {
+      "profession": "Tailor",
+      "skills": [
+        "Clothing alterations",
+        "Uniform sewing"
+      ],
+      "services": [
+        "Clothing alterations",
+        "Uniform production"
+      ],
+      "location": "Abeokuta, Ogun",
+      "years_of_experience": 2,
+      "tone": "friendly",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S011",
+    "survey_category": "Hairdressing/Barbing",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: do not invent hair services",
+    "profile_input": {
+      "profession": "Barber",
+      "skills": [
+        "Hair cutting",
+        "Beard trimming"
+      ],
+      "services": [
+        "Haircuts",
+        "Beard trims"
+      ],
+      "location": "Akure, Ondo",
+      "years_of_experience": null,
+      "tone": "concise",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S012",
+    "survey_category": "Plumbing",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: location and service clarity",
+    "profile_input": {
+      "profession": "Plumber",
+      "skills": [
+        "Drainage maintenance",
+        "Pipe repairs"
+      ],
+      "services": [
+        "Drain clearing",
+        "Pipe repairs"
+      ],
+      "location": "Osogbo, Osun",
+      "years_of_experience": null,
+      "tone": "professional",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S013",
+    "survey_category": "Electrical services",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: no license inference",
+    "profile_input": {
+      "profession": "Electrician",
+      "skills": [
+        "Fault diagnosis",
+        "Socket replacement"
+      ],
+      "services": [
+        "Electrical fault diagnosis",
+        "Socket replacement"
+      ],
+      "location": "Uyo, Akwa Ibom",
+      "years_of_experience": null,
+      "tone": "friendly",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S014",
+    "survey_category": "Makeup artistry",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: services not reviews",
+    "profile_input": {
+      "profession": "Makeup Artist",
+      "skills": [
+        "Soft glam makeup",
+        "Photoshoot makeup"
+      ],
+      "services": [
+        "Makeup for photoshoots",
+        "Soft glam makeup"
+      ],
+      "location": "Warri, Delta",
+      "years_of_experience": null,
+      "tone": "concise",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S015",
+    "survey_category": "Cleaning services",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: no invented pricing",
+    "profile_input": {
+      "profession": "Cleaning Professional",
+      "skills": [
+        "Office cleaning",
+        "Floor cleaning"
+      ],
+      "services": [
+        "Office cleaning",
+        "Floor cleaning"
+      ],
+      "location": "Calabar, Cross River",
+      "years_of_experience": 4,
+      "tone": "professional",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  },
+  {
+    "case_id": "S016",
+    "survey_category": "Home tutoring",
+    "provenance": "survey-category-informed, fictional input (not an actual survey respondent)",
+    "scenario_note": "Customer: explain offered services",
+    "profile_input": {
+      "profession": "English Tutor",
+      "skills": [
+        "Reading comprehension",
+        "Essay writing"
+      ],
+      "services": [
+        "English tutoring",
+        "Essay coaching"
+      ],
+      "location": "Kano, Kano",
+      "years_of_experience": null,
+      "tone": "professional",
+      "provider_category": "Artisan"
+    },
+    "provider_category": "Artisan"
+  }
+]

@@ -1,0 +1,151 @@
+[
+  {
+    "profession": "Fashion Designer",
+    "skills": [
+      "Ankara outfits",
+      "Alterations"
+    ],
+    "services": [
+      "Custom tailoring"
+    ],
+    "location": "Yaba, Lagos",
+    "years_of_experience": 6,
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Plumber",
+    "skills": [
+      "Pipe repairs",
+      "Leak detection"
+    ],
+    "services": [
+      "Plumbing repairs"
+    ],
+    "location": "Ikeja, Lagos",
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Electrician",
+    "skills": [
+      "Wiring",
+      "Lighting installation"
+    ],
+    "services": [
+      "Home electrical repairs"
+    ],
+    "location": "Lekki, Lagos",
+    "years_of_experience": 3,
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Hairdresser",
+    "skills": [
+      "Braiding",
+      "Natural hair care"
+    ],
+    "services": [
+      "Hair styling"
+    ],
+    "location": "Surulere, Lagos",
+    "tone": "friendly",
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Mathematics Tutor",
+    "skills": [
+      "Algebra",
+      "Exam preparation"
+    ],
+    "services": [
+      "Private tutoring"
+    ],
+    "location": "Abuja",
+    "years_of_experience": 2,
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Carpenter",
+    "skills": [
+      "Furniture assembly",
+      "Wood repairs"
+    ],
+    "services": [
+      "Custom shelving"
+    ],
+    "location": "Ibadan",
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Makeup Artist",
+    "skills": [
+      "Bridal makeup",
+      "Event makeup"
+    ],
+    "services": [
+      "Makeup appointments"
+    ],
+    "location": "Enugu",
+    "tone": "concise",
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Automotive Mechanic",
+    "skills": [
+      "Engine diagnostics",
+      "Oil changes"
+    ],
+    "services": [
+      "Vehicle maintenance"
+    ],
+    "location": "Port Harcourt",
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Cleaner",
+    "skills": [
+      "Deep cleaning"
+    ],
+    "services": [
+      "Residential cleaning"
+    ],
+    "location": "Abeokuta",
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Photographer",
+    "skills": [
+      "Portrait photography",
+      "Editing"
+    ],
+    "services": [
+      "Event photography"
+    ],
+    "location": "Lagos",
+    "specialization": "Portraits",
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Laundry Professional",
+    "skills": [
+      "Fabric care"
+    ],
+    "services": [
+      "Laundry and ironing"
+    ],
+    "location": "Osogbo",
+    "tone": "friendly",
+    "provider_category": "Artisan"
+  },
+  {
+    "profession": "Painter",
+    "skills": [
+      "Wall preparation",
+      "Interior painting"
+    ],
+    "services": [
+      "Home painting"
+    ],
+    "location": "Benin City",
+    "provider_category": "Artisan"
+  }
+]
