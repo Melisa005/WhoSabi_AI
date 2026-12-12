@@ -1,0 +1,81 @@
+id,profile_name,verified_name,is_match,category,is_synthetic
+2,Tope Nwosu,Temitope Nwosu,True,nickname,True
+3,Yusuf Danjuma,Abiola Danjuma,False,same_surname,True
+4,Blessing Afolabi,Blessing Ayo Afolabi,True,middle_name_missing,True
+6,Mrs Segun Lawal,Segun Lawal,True,title,True
+7,Grace Adeyeim,Grace Adeyemi,True,typo,True
+8,Funmilayo Nwosu,Funmilayo Umeh,False,same_first_name,True
+9,  CHINEDU   mohammed ,Chinedu Mohammed,True,case_spacing,True
+10,Uchenna Nwosu,Uchenna Nwosu,True,exact,True
+12,Kehinde A.,Kehinde Abubakar,True,initial,True
+14,Uchenna M.,Uchenna Mohammed,True,initial,True
+15,Temitope Adeyemi,Temilade Adeyemi,False,lookalike_first_name,True
+16,Abiola Mohammed,Abiola Mohammed,True,exact,True
+17,Emeka Abubakar,Emeka Ogunleye,False,same_first_name,True
+18,Abiola Okonkwo,Abiola Mohammed,False,same_first_name,True
+20,Adebayo S.,Adebayo Salako,True,initial,True
+21,Ify Lawal,Ifeoma Lawal,True,nickname,True
+22,Obinna Okafor,Obiora Okafor,False,lookalike_first_name,True
+24,Aisha Bello,Aisha Ngozi Bello,True,middle_name_missing,True
+25,Funmilayo Okonkwo,Kehinde Okonkwo,False,same_surname,True
+26,Eze Emmanuel,Emmanuel Eze,True,swapped_order,True
+27,Dr Uchenna Chukwu,Uchenna Chukwu,True,title,True
+28,Ngozi Nwosu-Eze,Ngozi Nwosu Eze,True,hyphenated_surname,True
+29,  TEMITOPE   adewale ,Temitope Adewale,True,case_spacing,True
+30,Babatunde Lawal,Emeka Lawal,False,same_surname,True
+33,Tochukwu Umeh,Tochukwu Eze,False,same_first_name,True
+35,Adebayo Okonkwo,Adebola Okonkwo,False,lookalike_first_name,True
+36,Emeka Onyeka,Emeka Onyeka,True,exact,True
+37,Emmanuel Bello,Kehinde Bello,False,same_surname,True
+38,Emeka Chukwu,Halima Balogun,False,different_person,True
+39,Mrs Oluwakemi Adeyemi,Oluwakemi Adeyemi,True,title,True
+41,Femi Balogun,Olufemi Balogun,True,nickname,True
+42,Babatunde L.,Babatunde Lawal,True,initial,True
+43,  CHINEDU   balogun ,Chinedu Balogun,True,case_spacing,True
+44,Adebayo Chukwu,Adebola Chukwu,False,lookalike_first_name,True
+47,Fatima Umeh,Fatima Salako,False,same_first_name,True
+48,Emamnuel Ibekwe,Emmanuel Ibekwe,True,typo,True
+49,Chinedu Lawal,Zainab Chukwu,False,different_person,True
+50,  TOCHUKWU   onyeka ,Tochukwu Onyeka,True,case_spacing,True
+51,Bessing Okonkwo,Blessing Okonkwo,True,typo,True
+52,Oluwaseun Nwosu,Oluwaseun Nwosu,True,exact,True
+53,Ogunleye Musa,Musa Ogunleye,True,swapped_order,True
+55,  FUNMILAYO   abubakar ,Funmilayo Abubakar,True,case_spacing,True
+56,Oluwaseun Onyeka,Oluwaseun Adewale,False,same_first_name,True
+57,Chiamaka Adeyemi,Chiamaka Adeyemi,True,exact,True
+58,Babatunde Abubakar,Ifeoma Onyeka,False,different_person,True
+59,Engr Oluwakemi Adeyemi,Oluwakemi Adeyemi,True,title,True
+60,Obinna Chukwu,Obiora Chukwu,False,lookalike_first_name,True
+61,Ibrahim Eze,Chiamaka Salako,False,different_person,True
+62,Grace Okonkwo,Grace Okonkwo-Eze,True,extra_surname_part,True
+63,Emma Ogunleye,Emmanuel Ogunleye,True,nickname,True
+64,Halima Mohammed,Halima Amaka Mohammed,True,middle_name_missing,True
+65,Femi Adewale,Olufemi Adewale,True,nickname,True
+66,Abiola Mohammed,Obinna Mohammed,False,same_surname,True
+67,Babatunde Bello,Babatunde Bukola Bello,True,middle_name_missing,True
+68,Aisha Adewale,Temitope Adewale,False,same_surname,True
+69,Emmanuel Mohammed,Adebayo Olawale,False,different_person,True
+70,Bayo Balogun,Adebayo Balogun,True,nickname_not_in_list,True
+72,Mrs Uchenna Salako,Uchenna Salako,True,title,True
+73,Emmanuel Olawale,Adebayo Nwosu,False,different_person,True
+75,Emmanuel Chukwu,E. Chukwu,True,initial_first_name,True
+76,Chinedu Ogunleye,Halima Olawale,False,different_person,True
+79,Chinedu Adeyemi,Chinenye Adeyemi,False,lookalike_first_name,True
+80,Olufemi Ibekwe,Uchenna Olawale,False,different_person,True
+82,Babatunde Okonkwo,Babatunde Mohammed,False,same_first_name,True
+83,Chief Musa Afolabi,Musa Afolabi,True,title,True
+85,Chinedu Ogunleye,Chinedu Ogunleye,True,exact,True
+86,Tope Okafor,Temitope Okafor,True,nickname,True
+87,Yusuf Nwoosu,Yusuf Nwosu,True,typo,True
+88,Babatunde Abubakar,Babatunde Abubakar,True,exact,True
+89,Yusuf Baloguun,Yusuf Balogun,True,typo,True
+90,Chinedu Mohammed,Chinenye Mohammed,False,lookalike_first_name,True
+92,Babatunde Balogun,Chinedu Balogun,False,same_surname,True
+93,Temitope Abubakar,Temilade Abubakar,False,lookalike_first_name,True
+94,Olufemi Adeyemi,Olufemi Nwosu,False,same_first_name,True
+95,Balogun Ngozi,Ngozi Balogun,True,swapped_order,True
+96,Zainab Bello,Funmilayo Danjuma,False,different_person,True
+97,Temitope Nwosu,Tochukwu Nwosu,False,same_surname,True
+98,Okafor Aisha,Aisha Okafor,True,swapped_order,True
+99,Obinna Mohammed,Obiora Mohammed,False,lookalike_first_name,True
+100,Seun Ogunleye,Oluwaseun Ogunleye,True,nickname,True

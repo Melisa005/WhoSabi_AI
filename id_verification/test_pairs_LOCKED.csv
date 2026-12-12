@@ -1,0 +1,21 @@
+id,profile_name,verified_name,is_match,category,is_synthetic
+84,Zainab E.,Zainab Eze,True,initial,True
+54,Pastor Emeka Okonkwo,Emeka Okonkwo,True,title,True
+71,Obinna Chukwu,Obinna Umeh,False,same_first_name,True
+46,Lawal Emmanuel,Emmanuel Lawal,True,swapped_order,True
+45,Adebayo Dannjuma,Adebayo Danjuma,True,typo,True
+40,Umeh Segun,Segun Umeh,True,swapped_order,True
+23,Yusuf Ogunleyye,Yusuf Ogunleye,True,typo,True
+81,Chinedu Danjuma,Ngozi Ibekwe,False,different_person,True
+11,Okonkwo Oluwaseun,Oluwaseun Okonkwo,True,swapped_order,True
+1,Ifeoma Lawal,Ifeoma Nwosu,False,same_first_name,True
+19,  CHIAMAKA   abubakar ,Chiamaka Abubakar,True,case_spacing,True
+31,  FUNMILAYO   mohammed ,Funmilayo Mohammed,True,case_spacing,True
+74,Oluwaseun Eze,Oluwaseun Ifeanyi Eze,True,middle_name_missing,True
+34,Segun B.,Segun Balogun,True,initial,True
+91,Uchenna Ogunleye,Uchechi Ogunleye,False,lookalike_first_name,True
+5,Halima Onyeka,Halima Ifeanyi Onyeka,True,middle_name_missing,True
+77,Babatunde Adeyemi,Emeka Adeyemi,False,same_surname,True
+78,Yusuf O.,Yusuf Ogunleye,True,initial,True
+13,Blessing Abubakar,Kehinde Abubakar,False,same_surname,True
+32,Emeka Adeyemi,Emeka Chidi Adeyemi,True,middle_name_missing,True
