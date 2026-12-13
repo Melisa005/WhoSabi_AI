@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: whosabi-provider-discovery
+    runtime: python
+    region: oregon
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn src.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: API_KEY
+        sync: false
+      - key: MODEL_NAME
+        value: sentence-transformers/all-MiniLM-L6-v2
+      - key: SEMANTIC_WEIGHT
+        value: "0.70"
+      - key: LEXICAL_WEIGHT
+        value: "0.30"
+      - key: LOG_LEVEL
+        value: INFO
