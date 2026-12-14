@@ -37,11 +37,26 @@ def test_duplicate_skills_rejected():
 def test_api_response(monkeypatch):
     monkeypatch.setenv("PROFILE_GENERATOR", "template")
     client = TestClient(app)
-    r = client.post('/api/v1/profiles/generate', json=EXAMPLE)
+    r = client.post(
+    '/api/v1/profiles/generate',
+    json=EXAMPLE,
+    headers={
+        "X-API-Key": "whosabi-test-key-not-for-production"
+    }
+)
     assert r.status_code == 200
     assert r.json()['status'] == 'draft'
 
 def test_api_validation():
     client = TestClient(app)
-    r = client.post('/api/v1/profiles/generate', json={**EXAMPLE, 'years_of_experience':-1})
+    r = client.post(
+    '/api/v1/profiles/generate',
+    json={
+        **EXAMPLE,
+        'years_of_experience': -1
+    },
+    headers={
+        "X-API-Key": "whosabi-test-key-not-for-production"
+    }
+)
     assert r.status_code == 422
