@@ -63,7 +63,13 @@ def test_no_photos_produces_no_captions():
 
 def test_revised_api_returns_draft(monkeypatch):
     monkeypatch.setenv('PROFILE_GENERATOR', 'template')
-    response = TestClient(app).post('/api/v1/profiles/generate', json=DIGITAL)
+    response = TestClient(app).post(
+    '/api/v1/profiles/generate',
+    json=DIGITAL,
+    headers={
+        "X-API-Key": "whosabi-test-key-not-for-production"
+    }
+)
     assert response.status_code == 200
     body = response.json()
     assert body['status'] == 'draft'
