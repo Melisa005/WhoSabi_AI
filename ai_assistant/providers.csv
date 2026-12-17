@@ -1,0 +1,30 @@
+id,name,category,service,city,area,price_from,rating,review_count,verification,availability
+1,Chinedu Okafor,Artisan,Electrician,Lagos,Ikeja,8000,4.7,31,Verified,Available this week
+2,Bola Adewale,Artisan,Electrician,Lagos,Surulere,6000,4.2,12,Pending review,
+3,Musa Ibrahim,Artisan,Electrician,Abuja,Wuse,7000,4.5,18,Verified,Available this week
+4,Emeka Nwosu,Artisan,Plumber,Lagos,Lekki,10000,4.8,40,Verified,Booked until next week
+5,Segun Balogun,Artisan,Plumber,Lagos,Yaba,5000,4.0,9,Not verified,Available this week
+6,Hauwa Bello,Artisan,Plumber,Abuja,Garki,6500,4.4,15,Verified,
+7,Tunde Salako,Artisan,Carpenter,Lagos,Ikeja,15000,4.6,22,Verified,Available this week
+8,Ifeanyi Obi,Artisan,Carpenter,Abuja,Gwarinpa,12000,4.3,11,Pending review,Available this week
+9,Funmi Adeyemi,Artisan,Fashion Designer,Lagos,Yaba,20000,4.9,56,Verified,Booked until next week
+10,Adaeze Eze,Artisan,Fashion Designer,Lagos,Surulere,18000,4.7,27,Verified,Available this week
+11,Zainab Lawal,Artisan,Fashion Designer,Abuja,Maitama,25000,4.5,14,Not verified,
+12,Blessing Udoh,Artisan,Hairstylist,Lagos,Lekki,12000,4.6,33,Verified,Available this week
+13,Ngozi Anya,Artisan,Hairstylist,Abuja,Wuse,10000,4.1,8,Resubmission required,Available this week
+14,Kemi Dosunmu,Artisan,Makeup Artist,Lagos,Ikeja,30000,4.8,44,Verified,Booked until next week
+15,Amina Yusuf,Artisan,Makeup Artist,Abuja,Garki,25000,4.4,10,Pending review,
+16,Peter Ojo,Artisan,Painter,Lagos,Surulere,20000,4.2,7,Verified,Available this week
+17,Dauda Abubakar,Artisan,Painter,Abuja,Wuse,18000,4.1,5,Verified,Available this week
+18,Sadiq Danladi,Artisan,Mechanic,Abuja,Gwarinpa,9000,4.6,25,Verified,Available this week
+19,Chioma Nnadi,Artisan,Nail Technician,Lagos,Yaba,7000,4.5,19,Verified,Available this week
+20,Tobi Adebayo,Digital Freelancer,UI/UX Designer,Abuja,Wuse,80000,4.8,16,Verified,Available this week
+21,Dayo Akin,Digital Freelancer,Software Developer,Lagos,Yaba,150000,4.7,12,Verified,Booked until next week
+22,Ife Coker,Digital Freelancer,Software Developer,Abuja,Maitama,120000,4.3,6,Pending review,Available this week
+23,Lola Martins,Digital Freelancer,Graphic Designer,Lagos,Lekki,25000,4.6,21,Verified,Available this week
+24,Yakubu Sani,Digital Freelancer,Data Analyst,Abuja,Garki,60000,4.5,8,Verified,
+25,Rita Okoro,Digital Freelancer,Digital Marketer,Lagos,Ikeja,50000,4.4,13,Not verified,Available this week
+26,Kelechi Obi,Digital Freelancer,Content Creator,Lagos,Surulere,40000,,0,Not verified,
+27,Ibukun Israel,Artisan,Interior Designer,Lagos,Lekki,500000,4.7,20,Verified,
+28,Signature Spaces by Pepe,Artisan,Interior Designer,Lagos,Lekki,250000,5.0,89,Verified,
+29,Tayo Bankole,Artisan,Electrician,Lagos,Lekki,9000,4.6,14,Verified,Available this week
