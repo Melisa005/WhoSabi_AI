@@ -1,0 +1,34 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+
+# Environments, Python and editor caches
+.venv/
+venv/
+prolance/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+
+# Generated artifacts and personal datasets
+*.zip
+*.log
+test_results.txt
+evaluation_results.csv
+survey_evaluation/results_ollama.csv
+survey_evaluation/results_template.csv
+SKILLED PROFESSIONALS.csv
+Clients & Service Seekers.csv
+*.sqlite3
+.DS_Store
+Thumbs.db

@@ -1,0 +1,95 @@
+{
+  "providers": [
+    {
+      "id": "sample_001",
+      "display_name": "Demo Electrical Services",
+      "provider_type": "artisan",
+      "profession": "Electrician",
+      "services": [
+        "house wiring",
+        "fault diagnosis",
+        "solar installation"
+      ],
+      "skills": [
+        "electrical installation",
+        "inverter systems"
+      ],
+      "description": "Demonstration profile only. Residential electrical repairs and solar setup.",
+      "location": "Lekki, Lagos",
+      "service_areas": [
+        "Lekki",
+        "Ajah",
+        "Victoria Island"
+      ],
+      "min_price": 15000,
+      "max_price": 80000,
+      "currency": "NGN",
+      "rating": 4.8,
+      "review_count": 31,
+      "is_available": true,
+      "is_verified": true,
+      "profile_status": "active"
+    },
+    {
+      "id": "sample_002",
+      "display_name": "Demo Plumbing Works",
+      "provider_type": "artisan",
+      "profession": "Plumber",
+      "services": [
+        "pipe repairs",
+        "bathroom installation",
+        "water pump repairs"
+      ],
+      "skills": [
+        "pipe fitting",
+        "leak detection"
+      ],
+      "description": "Demonstration profile only. Plumbing maintenance for homes and offices.",
+      "location": "Ikeja, Lagos",
+      "service_areas": [
+        "Ikeja",
+        "Maryland",
+        "Ojodu"
+      ],
+      "min_price": 10000,
+      "max_price": 60000,
+      "currency": "NGN",
+      "rating": 4.6,
+      "review_count": 18,
+      "is_available": true,
+      "is_verified": false,
+      "profile_status": "active"
+    },
+    {
+      "id": "sample_003",
+      "display_name": "Demo Product Designer",
+      "provider_type": "digital_freelancer",
+      "profession": "UI/UX Designer",
+      "services": [
+        "mobile app design",
+        "website design",
+        "Figma prototyping"
+      ],
+      "skills": [
+        "Figma",
+        "user research",
+        "wireframing"
+      ],
+      "description": "Demonstration profile only. Designs user-friendly digital products.",
+      "location": "Remote, Lagos",
+      "service_areas": [
+        "Lagos",
+        "Abuja",
+        "Remote"
+      ],
+      "min_price": 50000,
+      "max_price": 250000,
+      "currency": "NGN",
+      "rating": 4.9,
+      "review_count": 12,
+      "is_available": true,
+      "is_verified": true,
+      "profile_status": "active"
+    }
+  ]
+}

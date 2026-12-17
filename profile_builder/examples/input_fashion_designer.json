@@ -1,0 +1,17 @@
+{
+  "profession": "Fashion Designer",
+  "skills": [
+    "Bridal wear",
+    "Ankara outfits",
+    "Alterations"
+  ],
+  "services": [
+    "Custom tailoring",
+    "Clothing alterations"
+  ],
+  "location": "Yaba, Lagos",
+  "years_of_experience": 6,
+  "specialization": "Bridal and bespoke wear",
+  "tone": "professional",
+  "provider_category": "Artisan"
+}
