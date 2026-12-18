@@ -21,7 +21,7 @@ Settings (environment variables, all optional):
     PROVIDERS_CACHE_SECONDS  default 300
     PROVIDERS_CSV         default: providers.csv (sample mode only)
     PROFILE_URL_TEMPLATE  default: /providers/{id}   (the frontend's profile page route)
-    SUPPORT_EMAIL         default: divineuche131@gmail.com
+    SUPPORT_EMAIL         default: support@whosabi.example
 """
 import os
 import re
@@ -38,7 +38,7 @@ API_KEY = os.environ.get("GEMINI_API_KEY")
 USE_LLM = bool(API_KEY)
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.1-flash-lite")
 PROFILE_URL = os.environ.get("PROFILE_URL_TEMPLATE", "/providers/{id}")
-SUPPORT_EMAIL = os.environ.get("SUPPORT_EMAIL", "divineuche131@gmail.com")
+SUPPORT_EMAIL = os.environ.get("SUPPORT_EMAIL", "support@whosabi.example")
 
 # ---------------------------------------------------------------- data
 PROVIDER_COLUMNS = ["id", "name", "category", "service", "city", "area", "price_from",
@@ -396,7 +396,13 @@ def extract_request(message):
     """Main extraction function: try the AI, fall back to rules."""
     if USE_LLM:
         try:
-            return extract_with_llm(message)
+            result = extract_with_llm(message)
+            # A specific place found by the rules (an area or a nickname like VGC or Orchid)
+            # beats the AI saying only the city, because the AI does not know our nicknames.
+            place = detect_location_by_rules(message)
+            if place and (not result["location"] or result["location"] in CITIES):
+                result["location"] = place
+            return result
         except Exception as e:
             if DEBUG:
                 print(f"   [debug] AI extraction failed ({e}); using rules instead.")
@@ -741,12 +747,19 @@ def compose_intro(user_message, session, results, total_matches, start=0):
 REFINE_HINT = ("You can refine by saying things like \"under 15k\", \"verified only\", or "
                "\"rated 4.5 and above\". Open a profile to see their portfolio and send a service request.")
 
+def _clean_id(value):
+    """Provider ids may be numbers (4) or text (a UUID). Keep numbers as numbers, anything else as text."""
+    try:
+        return int(value)
+    except (ValueError, TypeError):
+        return str(value)
+
 def provider_records(results):
     """Turn a results table into a list of plain dicts the frontend can render as cards."""
     records = []
     for _, row in results.iterrows():
         records.append({
-            "id": int(row["id"]),
+            "id": _clean_id(row["id"]),
             "name": row["name"],
             "category": row["category"],
             "service": row["service"],
@@ -758,7 +771,7 @@ def provider_records(results):
             "verification": row["verification"],
             "availability": None if pd.isna(row["availability"]) else row["availability"],
             "photo_url": None if ("photo_url" not in row.index or pd.isna(row["photo_url"])) else str(row["photo_url"]),
-            "profile_url": PROFILE_URL.format(id=int(row["id"])),
+            "profile_url": PROFILE_URL.format(id=_clean_id(row["id"])),
         })
     return records
 

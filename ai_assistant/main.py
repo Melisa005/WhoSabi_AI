@@ -96,3 +96,29 @@ def refresh_data():
     except Exception as e:
         raise HTTPException(status_code=502, detail=f"Could not load providers: {e}")
     return {"status": "reloaded", "providers_loaded": int(len(assistant.providers_df))}
+
+
+@app.post("/ai-check", dependencies=[Depends(require_key)])
+def ai_check():
+    """
+    Makes ONE tiny real call to Gemini and says whether it worked.
+    Use it to find out if Gemini is really working (never shows your key).
+    """
+    if not assistant.USE_LLM:
+        return {"ok": False, "ai_mode": "mock (rules only)",
+                "detail": "No GEMINI_API_KEY is set on this server, so Sabi is using simple rules."}
+    try:
+        reply = assistant.ask_llm("You are a connection test.", "Reply with the single word: OK", max_tokens=20)
+        return {"ok": True, "model": assistant.MODEL, "detail": "Gemini answered. Real AI mode is working.",
+                "sample_reply": reply[:40]}
+    except Exception as e:
+        status = getattr(getattr(e, "response", None), "status_code", None)
+        hints = {
+            400: "The request was rejected. Check the model name in GEMINI_MODEL.",
+            401: "The key was not accepted. Check GEMINI_API_KEY.",
+            403: "The key is not allowed to use this model. Check GEMINI_API_KEY and the model name.",
+            404: "Model not found. Use the exact model code, for example gemini-3.1-flash-lite.",
+            429: "The free limit was reached. Wait a minute and try again.",
+        }
+        return {"ok": False, "model": assistant.MODEL, "http_status": status,
+                "detail": hints.get(status, f"The call failed ({type(e).__name__}). Sabi still works with simple rules.")}

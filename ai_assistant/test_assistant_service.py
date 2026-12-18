@@ -4,12 +4,16 @@ Mini tests for the assistant service. Run:   pytest -q
 These run in mock mode with the sample data, so they work offline.
 """
 import os
-os.environ.pop("GEMINI_API_KEY", None)
-os.environ.pop("PROVIDERS_URL", None)
+# Tests always run in mock mode with the sample file, even if your .env has real keys.
+# (An empty value stops the .env file from filling it in.)
+os.environ["GEMINI_API_KEY"] = ""
+os.environ["PROVIDERS_URL"] = ""
 os.environ["SERVICE_API_KEY"] = "test-key"
 
 from fastapi.testclient import TestClient
 import main
+import whosabi_assistant as _assistant
+_assistant.USE_LLM = False          # belt and braces: no real AI in tests
 
 client = TestClient(main.app)
 KEY = {"X-API-Key": "test-key"}
@@ -124,3 +128,43 @@ def test_compare_is_built_from_the_data():
 def test_availability_questions_get_an_honest_note():
     r = ask("any plumber available today in Lekki").json()
     assert r["type"] == "results" and "can't see live availability" in r["message"]
+
+
+def test_ai_check_reports_mock_and_real_results():
+    import requests
+    import whosabi_assistant as a
+    assert client.post("/ai-check").status_code == 401                       # needs the key
+    r = client.post("/ai-check", headers=KEY).json()
+    assert r["ok"] is False and "No GEMINI_API_KEY" in r["detail"]           # mock mode says so
+
+    class Fake:
+        def __init__(self, code, text="OK"): self.status_code, self._t = code, text
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                err = requests.HTTPError(str(self.status_code)); err.response = self; raise err
+        def json(self): return {"candidates": [{"content": {"parts": [{"text": self._t}]}}]}
+
+    real_post, old_llm, old_key = requests.post, a.USE_LLM, a.API_KEY
+    try:
+        a.USE_LLM, a.API_KEY = True, "fake"
+        requests.post = lambda *x, **k: Fake(200)
+        assert client.post("/ai-check", headers=KEY).json()["ok"] is True
+        requests.post = lambda *x, **k: Fake(404)
+        r = client.post("/ai-check", headers=KEY).json()
+        assert r["ok"] is False and r["http_status"] == 404 and "Model not found" in r["detail"]
+    finally:
+        requests.post, a.USE_LLM, a.API_KEY = real_post, old_llm, old_key
+
+
+def test_a_specific_place_beats_the_ai_saying_just_the_city():
+    """With the AI on, "Orchid, Lagos" must still end up as Lekki (the AI only knows the city)."""
+    import whosabi_assistant as a
+    old_llm, old_fn = a.USE_LLM, a.extract_with_llm
+    try:
+        a.USE_LLM = True
+        a.extract_with_llm = lambda message: {"service": "Interior Designer", "location": "Lagos",
+                                              "max_budget": None, "min_rating": None, "verified_only": False}
+        found = a.extract_request("I need someone to redesign my living room in Orchid, Lagos")
+        assert found["location"] == "Lekki"
+    finally:
+        a.USE_LLM, a.extract_with_llm = old_llm, old_fn
